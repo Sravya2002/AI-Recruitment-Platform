@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+streamlit
+langchain
+langchain-openai
+openai
+python-dotenv
+faiss-cpu
+numpy
+pandas
+python-multipart
+requests
+azure-ai-formrecognizer
+scikit-learn
+python-docx
+PyPDF2
